@@ -1,0 +1,7 @@
+legal_area,matters,annual_demand_hours,outside_counsel_rate,active_fte,monthly_capacity_hours,annual_capacity_hours,capacity_gap_hours,capacity_gap_fte,workload_per_fte,open_roles,aged_open_roles,avg_days_open,critical_roles,avg_risk_score,high_risk_events,exits,annualized_attrition_rate,planning_risk_score,recommended_action
+Contracts,3375,54382.3,0.1,24,2485,29820,24562.3,17.06,2265.93,21,16,229.4,1,0.28,1,4.0,0.17,300.5,Rebalance matter intake and approve near-term contractor coverage
+Privacy,2115,33966.8,0.08,11,1288,15456,18510.8,12.85,3087.89,30,23,240.2,6,0.36,0,0.0,0.0,294.7,Rebalance matter intake and approve near-term contractor coverage
+Employment,1755,28356.2,0.09,5,588,7056,21300.2,14.79,5671.24,17,12,157.6,2,0.23,0,1.0,0.2,259.1,Rebalance matter intake and approve near-term contractor coverage
+Litigation,2485,40278.5,0.08,21,2454,29448,10830.5,7.52,1918.02,22,21,219.0,4,0.32,1,2.0,0.1,218.4,Rebalance matter intake and approve near-term contractor coverage
+Regulatory,1840,29033.4,0.08,23,2740,32880,-3846.6,-2.67,1262.32,26,23,222.2,4,0.3,2,5.0,0.22,145.5,Escalate aged requisitions with weekly hiring-manager unblock review
+IP,1106,17976.8,0.09,12,1363,16356,1620.8,1.13,1498.07,20,16,206.0,2,0.22,0,1.0,0.08,108.2,Escalate aged requisitions with weekly hiring-manager unblock review

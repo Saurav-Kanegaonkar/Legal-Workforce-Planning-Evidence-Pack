@@ -1,0 +1,7 @@
+check_name,table_name,failed_rows,severity
+roster_employee_id_unique,workforce_roster,0,high
+workload_has_area,legal_workload_intake,0,high
+vacancy_days_open_nonnegative,vacancy_pipeline,0,medium
+forecast_positive_demand,planning_forecast,0,high
+event_employee_match,attrition_and_mobility_events,0,high
+workload_estimated_hours_reasonable,legal_workload_intake,43,medium

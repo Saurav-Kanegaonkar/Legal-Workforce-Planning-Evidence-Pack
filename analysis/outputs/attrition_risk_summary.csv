@@ -1,0 +1,7 @@
+legal_area,avg_risk_score,high_risk_events,exits,annualized_attrition_rate
+Contracts,0.283,1,4.0,0.167
+Employment,0.234,0,1.0,0.2
+IP,0.216,0,1.0,0.083
+Litigation,0.319,1,2.0,0.095
+Privacy,0.36,0,0.0,0.0
+Regulatory,0.305,2,5.0,0.217

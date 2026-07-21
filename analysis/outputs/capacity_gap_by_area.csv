@@ -1,0 +1,7 @@
+legal_area,matters,annual_demand_hours,outside_counsel_rate,active_fte,monthly_capacity_hours,annual_capacity_hours,capacity_gap_hours,capacity_gap_fte,workload_per_fte
+Contracts,3375,54382.3,0.1,24,2485,29820,24562.3,17.06,2265.93
+Employment,1755,28356.2,0.09,5,588,7056,21300.2,14.79,5671.24
+Privacy,2115,33966.8,0.08,11,1288,15456,18510.8,12.85,3087.89
+Litigation,2485,40278.5,0.08,21,2454,29448,10830.5,7.52,1918.02
+IP,1106,17976.8,0.09,12,1363,16356,1620.8,1.13,1498.07
+Regulatory,1840,29033.4,0.08,23,2740,32880,-3846.6,-2.67,1262.32

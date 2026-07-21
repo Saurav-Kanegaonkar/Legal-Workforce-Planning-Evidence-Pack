@@ -1,0 +1,16 @@
+{
+  "total_source_rows": 13169,
+  "source_tables": 5,
+  "legal_areas": 6,
+  "active_fte": 96,
+  "annual_matters": 12676,
+  "open_roles": 136,
+  "aged_open_roles": 111,
+  "highest_gap_area": "Contracts",
+  "highest_gap_fte": 17.1,
+  "top_risk_area": "Contracts",
+  "top_risk_score": 300.5,
+  "average_days_open": 216.3,
+  "high_risk_events": 4,
+  "data_quality_failed_rows": 43
+}

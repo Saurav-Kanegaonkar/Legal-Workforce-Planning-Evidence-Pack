@@ -1,0 +1,169 @@
+requisition_id,legal_area,role_level,open_date,target_start_date,recruiting_stage,days_open,backfill_or_growth,priority
+REQ0001,Employment,Paralegal,2026-07-15,2026-10-11,Sourcing,169,Growth,Standard
+REQ0002,Employment,Senior Counsel,2026-10-24,2026-12-11,On hold,68,Backfill,Standard
+REQ0003,Contracts,Paralegal,2026-07-03,2026-09-04,HM screen,181,Backfill,Standard
+REQ0004,Employment,Paralegal,2026-08-28,2026-12-10,Filled,46,Backfill,High
+REQ0005,Regulatory,Counsel,2026-01-05,2026-03-23,On hold,360,Growth,Standard
+REQ0006,Litigation,Senior Counsel,2026-03-27,2026-06-26,Interview,279,Backfill,Standard
+REQ0007,Regulatory,Paralegal,2026-12-15,2027-03-07,Filled,85,Backfill,Standard
+REQ0008,Privacy,Analyst,2026-02-19,2026-04-16,Offer,315,Growth,Standard
+REQ0009,Privacy,Senior Counsel,2026-12-17,2027-03-13,On hold,14,Backfill,Critical
+REQ0010,IP,Counsel,2026-08-23,2026-11-13,Filled,78,Backfill,Standard
+REQ0011,Contracts,Counsel,2025-11-01,2025-12-28,HM screen,425,Backfill,Standard
+REQ0012,IP,Counsel,2026-08-06,2026-10-20,HM screen,147,Growth,Standard
+REQ0013,Litigation,Paralegal,2026-07-11,2026-08-28,Interview,173,Backfill,Critical
+REQ0014,Privacy,Paralegal,2025-12-21,2026-03-28,HM screen,375,Backfill,Standard
+REQ0015,Regulatory,Senior Counsel,2026-06-25,2026-09-08,Sourcing,189,Backfill,Critical
+REQ0016,Litigation,Counsel,2026-09-29,2027-01-08,Interview,93,Backfill,Critical
+REQ0017,IP,Counsel,2026-07-08,2026-10-14,Sourcing,176,Backfill,High
+REQ0018,Privacy,Counsel,2026-11-06,2027-01-23,Filled,47,Backfill,Standard
+REQ0019,IP,Senior Counsel,2026-10-26,2027-01-20,HM screen,66,Growth,High
+REQ0020,Regulatory,Paralegal,2026-10-09,2026-12-08,Sourcing,83,Backfill,High
+REQ0021,Employment,Counsel,2026-08-04,2026-11-08,Interview,149,Backfill,Standard
+REQ0022,Regulatory,Analyst,2026-10-01,2026-12-11,Interview,91,Growth,High
+REQ0023,IP,Senior Counsel,2026-07-13,2026-10-19,Filled,49,Backfill,Standard
+REQ0024,Litigation,Paralegal,2026-06-24,2026-09-07,HM screen,190,Growth,Standard
+REQ0025,Litigation,Paralegal,2026-05-23,2026-07-13,Sourcing,222,Backfill,High
+REQ0026,Regulatory,Paralegal,2026-01-02,2026-02-28,Offer,363,Growth,High
+REQ0027,IP,Paralegal,2026-12-17,2027-02-27,On hold,14,Backfill,Standard
+REQ0028,Regulatory,Counsel,2026-06-28,2026-08-26,Interview,186,Backfill,High
+REQ0029,Employment,Counsel,2026-12-23,2027-02-25,Intake,8,Backfill,High
+REQ0030,IP,Counsel,2026-01-04,2026-04-15,Offer,361,Backfill,Standard
+REQ0031,Regulatory,Analyst,2025-11-19,2026-02-16,HM screen,407,Backfill,Standard
+REQ0032,IP,Senior Counsel,2025-12-22,2026-03-17,HM screen,374,Backfill,Standard
+REQ0033,Contracts,Paralegal,2025-12-14,2026-01-28,Intake,382,Backfill,Standard
+REQ0034,Employment,Counsel,2026-04-29,2026-07-20,Sourcing,246,Growth,High
+REQ0035,IP,Paralegal,2026-12-20,2027-03-14,Sourcing,11,Backfill,Critical
+REQ0036,Regulatory,Counsel,2026-01-29,2026-04-22,HM screen,336,Backfill,Standard
+REQ0037,Contracts,Paralegal,2026-10-31,2027-02-11,HM screen,61,Backfill,High
+REQ0038,Privacy,Paralegal,2025-11-23,2026-02-16,Filled,46,Backfill,High
+REQ0039,Regulatory,Paralegal,2026-09-24,2027-01-09,HM screen,98,Backfill,Standard
+REQ0040,Litigation,Counsel,2026-08-25,2026-10-18,Interview,128,Backfill,Standard
+REQ0041,Employment,Counsel,2026-07-11,2026-09-09,Sourcing,173,Backfill,Standard
+REQ0042,Regulatory,Counsel,2026-07-02,2026-10-10,Filled,87,Backfill,Standard
+REQ0043,Privacy,Paralegal,2025-12-31,2026-03-04,Sourcing,365,Growth,Standard
+REQ0044,Regulatory,Paralegal,2026-10-19,2026-12-27,Sourcing,73,Growth,Standard
+REQ0045,Employment,Paralegal,2025-12-31,2026-03-24,Filled,78,Backfill,Standard
+REQ0046,Privacy,Counsel,2026-12-20,2027-03-13,Filled,80,Growth,Standard
+REQ0047,Privacy,Paralegal,2026-07-05,2026-10-20,Sourcing,179,Backfill,Standard
+REQ0048,Regulatory,Senior Counsel,2026-02-15,2026-04-28,HM screen,319,Growth,Critical
+REQ0049,IP,Counsel,2025-12-19,2026-02-17,Filled,52,Growth,Standard
+REQ0050,Regulatory,Paralegal,2026-08-16,2026-11-11,Sourcing,137,Growth,Standard
+REQ0051,Employment,Senior Counsel,2026-02-26,2026-05-03,Offer,308,Growth,High
+REQ0052,IP,Paralegal,2026-03-31,2026-07-05,Interview,275,Backfill,Standard
+REQ0053,Employment,Counsel,2026-07-05,2026-08-23,Sourcing,179,Backfill,Critical
+REQ0054,Regulatory,Counsel,2025-12-22,2026-03-26,Filled,55,Growth,Critical
+REQ0055,Regulatory,Senior Counsel,2026-05-15,2026-08-17,Offer,230,Growth,Standard
+REQ0056,IP,Counsel,2026-05-01,2026-06-21,Filled,88,Growth,Standard
+REQ0057,Litigation,Paralegal,2025-12-24,2026-03-02,Offer,372,Growth,Standard
+REQ0058,Contracts,Paralegal,2026-06-05,2026-09-18,Interview,209,Growth,High
+REQ0059,Regulatory,Senior Counsel,2026-11-11,2027-02-02,Interview,50,Backfill,Standard
+REQ0060,Employment,Paralegal,2026-06-07,2026-09-21,Interview,207,Growth,Standard
+REQ0061,Litigation,Counsel,2026-05-14,2026-08-25,Offer,231,Backfill,Critical
+REQ0062,Litigation,Analyst,2025-12-25,2026-03-09,HM screen,371,Growth,High
+REQ0063,Privacy,Analyst,2026-12-20,2027-03-07,Sourcing,11,Growth,High
+REQ0064,Litigation,Senior Counsel,2026-09-06,2026-12-01,Filled,54,Growth,Critical
+REQ0065,Regulatory,Counsel,2026-03-09,2026-06-13,HM screen,297,Backfill,High
+REQ0066,Contracts,Paralegal,2026-09-19,2027-01-06,Filled,29,Growth,Standard
+REQ0067,Privacy,Paralegal,2026-05-11,2026-06-30,Sourcing,234,Backfill,High
+REQ0068,IP,Paralegal,2026-01-11,2026-03-16,On hold,354,Growth,High
+REQ0069,Employment,Counsel,2026-10-16,2026-12-16,Interview,76,Growth,High
+REQ0070,Litigation,Paralegal,2026-08-08,2026-10-03,Filled,35,Growth,High
+REQ0071,Contracts,Paralegal,2026-05-14,2026-08-17,Interview,231,Backfill,Standard
+REQ0072,Regulatory,Senior Counsel,2026-06-22,2026-09-10,Sourcing,192,Growth,High
+REQ0073,Contracts,Counsel,2026-05-10,2026-07-07,On hold,235,Backfill,High
+REQ0074,Privacy,Counsel,2025-12-20,2026-02-12,Offer,376,Backfill,Standard
+REQ0075,Litigation,Counsel,2026-10-14,2027-01-31,Interview,78,Growth,High
+REQ0076,Privacy,Senior Counsel,2026-02-08,2026-04-05,HM screen,326,Backfill,Standard
+REQ0077,Privacy,Paralegal,2026-12-24,2027-04-11,Sourcing,8,Backfill,Standard
+REQ0078,Contracts,Counsel,2026-12-06,2027-03-07,On hold,25,Backfill,High
+REQ0079,Regulatory,Paralegal,2026-01-14,2026-04-26,Sourcing,351,Growth,Critical
+REQ0080,Contracts,Paralegal,2026-10-29,2026-12-17,Offer,63,Backfill,Standard
+REQ0081,Privacy,Senior Counsel,2026-03-08,2026-06-08,HM screen,298,Backfill,High
+REQ0082,IP,Counsel,2026-02-08,2026-04-23,Filled,89,Backfill,Standard
+REQ0083,Contracts,Senior Counsel,2026-01-01,2026-03-30,Offer,364,Growth,Standard
+REQ0084,Regulatory,Paralegal,2026-03-01,2026-05-09,Interview,305,Backfill,High
+REQ0085,Employment,Paralegal,2026-07-30,2026-10-02,Interview,154,Backfill,Critical
+REQ0086,Privacy,Paralegal,2026-08-23,2026-11-04,HM screen,130,Backfill,High
+REQ0087,IP,Counsel,2026-04-14,2026-06-09,Offer,261,Growth,Standard
+REQ0088,Litigation,Senior Counsel,2026-04-19,2026-06-05,On hold,256,Growth,Standard
+REQ0089,IP,Counsel,2026-11-29,2027-01-24,Interview,32,Backfill,High
+REQ0090,Litigation,Paralegal,2026-07-09,2026-10-16,Interview,175,Backfill,Critical
+REQ0091,Regulatory,Senior Counsel,2026-03-03,2026-05-11,Filled,78,Backfill,Standard
+REQ0092,Privacy,Senior Counsel,2026-01-09,2026-02-24,Sourcing,356,Backfill,Critical
+REQ0093,Regulatory,Paralegal,2025-12-04,2026-02-06,HM screen,392,Backfill,High
+REQ0094,Privacy,Analyst,2026-02-28,2026-06-14,Interview,306,Backfill,Critical
+REQ0095,Privacy,Senior Counsel,2026-04-24,2026-07-20,Sourcing,251,Growth,Standard
+REQ0096,IP,Paralegal,2026-01-20,2026-03-28,Interview,345,Backfill,Critical
+REQ0097,Privacy,Paralegal,2026-04-02,2026-06-08,Interview,273,Backfill,Standard
+REQ0098,Litigation,Senior Counsel,2026-01-19,2026-04-18,HM screen,346,Backfill,Standard
+REQ0099,Litigation,Counsel,2026-07-27,2026-10-17,HM screen,157,Backfill,Standard
+REQ0100,Privacy,Paralegal,2026-08-16,2026-11-06,Filled,88,Backfill,Critical
+REQ0101,Privacy,Paralegal,2026-12-23,2027-02-27,Filled,37,Growth,Standard
+REQ0102,Litigation,Paralegal,2026-04-07,2026-07-19,Filled,50,Growth,Standard
+REQ0103,Privacy,Analyst,2026-05-25,2026-08-24,Interview,220,Backfill,Standard
+REQ0104,Contracts,Counsel,2026-07-28,2026-10-24,HM screen,156,Growth,Standard
+REQ0105,Litigation,Paralegal,2026-05-29,2026-08-13,HM screen,216,Backfill,High
+REQ0106,Regulatory,Counsel,2026-10-15,2027-01-15,HM screen,77,Backfill,Critical
+REQ0107,Litigation,Paralegal,2026-08-13,2026-11-10,HM screen,140,Growth,Standard
+REQ0108,Employment,Senior Counsel,2026-12-06,2027-03-15,HM screen,25,Backfill,Standard
+REQ0109,IP,Paralegal,2026-03-12,2026-06-11,Interview,294,Backfill,High
+REQ0110,Privacy,Paralegal,2026-02-22,2026-04-12,Intake,312,Backfill,High
+REQ0111,Regulatory,Analyst,2026-10-23,2026-12-23,Offer,69,Growth,Standard
+REQ0112,Regulatory,Paralegal,2026-01-30,2026-03-26,On hold,335,Backfill,High
+REQ0113,Privacy,Paralegal,2026-02-13,2026-05-05,On hold,321,Growth,Standard
+REQ0114,Contracts,Paralegal,2026-06-12,2026-09-28,On hold,202,Backfill,Standard
+REQ0115,Privacy,Counsel,2026-06-14,2026-09-30,Interview,200,Growth,High
+REQ0116,Employment,Senior Counsel,2026-06-21,2026-08-24,Interview,193,Backfill,Standard
+REQ0117,Litigation,Paralegal,2026-08-08,2026-11-23,Filled,44,Growth,Standard
+REQ0118,Contracts,Counsel,2026-07-23,2026-10-05,Sourcing,161,Backfill,Standard
+REQ0119,Contracts,Paralegal,2026-01-20,2026-04-08,Intake,345,Growth,High
+REQ0120,Contracts,Senior Counsel,2026-11-07,2027-01-22,Interview,54,Backfill,Standard
+REQ0121,Litigation,Senior Counsel,2026-10-25,2027-01-31,Filled,38,Backfill,Standard
+REQ0122,Privacy,Senior Counsel,2025-11-10,2026-01-09,HM screen,416,Backfill,Standard
+REQ0123,Litigation,Counsel,2026-06-01,2026-09-13,Sourcing,213,Growth,High
+REQ0124,Employment,Paralegal,2026-04-06,2026-07-05,Offer,269,Backfill,Standard
+REQ0125,Privacy,Paralegal,2026-04-04,2026-07-03,HM screen,271,Growth,Standard
+REQ0126,Regulatory,Counsel,2026-06-15,2026-09-28,HM screen,199,Backfill,Standard
+REQ0127,Employment,Paralegal,2026-11-12,2027-02-12,HM screen,49,Backfill,High
+REQ0128,Privacy,Counsel,2025-11-10,2026-02-09,HM screen,416,Backfill,Critical
+REQ0129,Privacy,Senior Counsel,2026-10-18,2027-01-14,Interview,74,Growth,Standard
+REQ0130,Contracts,Senior Counsel,2026-10-11,2026-12-28,Filled,56,Backfill,Standard
+REQ0131,Litigation,Analyst,2026-04-23,2026-06-28,Interview,252,Backfill,Standard
+REQ0132,Regulatory,Paralegal,2026-08-08,2026-09-28,Filled,28,Backfill,Critical
+REQ0133,Privacy,Senior Counsel,2026-11-13,2027-01-09,Interview,48,Backfill,Critical
+REQ0134,Regulatory,Paralegal,2026-03-30,2026-06-23,HM screen,276,Backfill,High
+REQ0135,IP,Counsel,2026-04-27,2026-06-19,Intake,248,Backfill,Standard
+REQ0136,Litigation,Paralegal,2026-12-16,2027-02-14,Sourcing,15,Backfill,Standard
+REQ0137,IP,Paralegal,2026-08-20,2026-10-05,On hold,133,Backfill,Standard
+REQ0138,Contracts,Paralegal,2026-01-31,2026-03-25,Sourcing,334,Backfill,Standard
+REQ0139,Litigation,Paralegal,2026-02-26,2026-06-10,On hold,308,Growth,Standard
+REQ0140,Privacy,Paralegal,2026-03-29,2026-06-03,Offer,277,Backfill,High
+REQ0141,IP,Counsel,2026-06-15,2026-08-07,HM screen,199,Backfill,Standard
+REQ0142,Regulatory,Senior Counsel,2025-12-21,2026-03-11,Filled,71,Growth,Standard
+REQ0143,Employment,Paralegal,2026-12-03,2027-01-28,Intake,28,Growth,Standard
+REQ0144,Litigation,Analyst,2026-11-29,2027-01-17,Filled,95,Growth,Critical
+REQ0145,Regulatory,Paralegal,2026-02-11,2026-05-05,Filled,66,Growth,Standard
+REQ0146,Employment,Counsel,2025-12-18,2026-04-02,Interview,378,Growth,High
+REQ0147,Litigation,Counsel,2026-01-12,2026-04-13,Interview,353,Backfill,Standard
+REQ0148,Regulatory,Analyst,2026-09-16,2026-12-03,HM screen,106,Backfill,Standard
+REQ0149,Privacy,Senior Counsel,2026-04-14,2026-06-05,Filled,36,Growth,High
+REQ0150,Privacy,Analyst,2026-12-23,2027-03-13,Offer,8,Backfill,Critical
+REQ0151,Litigation,Paralegal,2026-04-24,2026-07-07,HM screen,251,Backfill,High
+REQ0152,IP,Paralegal,2026-05-20,2026-09-03,Sourcing,225,Backfill,High
+REQ0153,Contracts,Senior Counsel,2025-12-21,2026-03-20,Sourcing,375,Backfill,Critical
+REQ0154,Contracts,Paralegal,2026-04-07,2026-05-24,Sourcing,268,Growth,Standard
+REQ0155,Privacy,Senior Counsel,2026-01-14,2026-04-07,Offer,351,Backfill,Standard
+REQ0156,Contracts,Counsel,2025-12-22,2026-02-21,Sourcing,374,Growth,Standard
+REQ0157,IP,Senior Counsel,2025-11-01,2026-01-26,Intake,425,Growth,High
+REQ0158,Contracts,Senior Counsel,2025-12-13,2026-02-28,Filled,29,Growth,High
+REQ0159,Employment,Paralegal,2026-07-03,2026-08-26,Filled,29,Backfill,Standard
+REQ0160,Regulatory,Paralegal,2026-04-20,2026-07-20,Interview,255,Backfill,High
+REQ0161,Contracts,Senior Counsel,2026-11-08,2026-12-27,Sourcing,53,Backfill,High
+REQ0162,Contracts,Senior Counsel,2026-02-15,2026-04-21,Sourcing,319,Backfill,Standard
+REQ0163,Employment,Senior Counsel,2026-10-14,2027-01-26,Filled,72,Growth,Standard
+REQ0164,Privacy,Counsel,2026-10-19,2026-12-08,Sourcing,73,Backfill,Standard
+REQ0165,IP,Paralegal,2026-09-26,2026-12-10,HM screen,96,Backfill,Standard
+REQ0166,Litigation,Counsel,2026-06-03,2026-08-10,Filled,87,Backfill,Standard
+REQ0167,Privacy,Counsel,2025-11-23,2026-01-29,Intake,403,Backfill,Standard
+REQ0168,IP,Counsel,2026-10-07,2026-12-13,HM screen,85,Growth,Standard
